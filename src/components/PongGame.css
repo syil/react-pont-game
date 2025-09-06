@@ -1,0 +1,41 @@
+
+.pong-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-top: 32px;
+}
+
+.scoreboard {
+	font-size: 2rem;
+	color: #fff;
+	margin-bottom: 16px;
+	font-family: monospace;
+}
+
+.pong-area {
+	position: relative;
+	background: #222;
+	border: 4px solid #0ff;
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+.net {
+	position: absolute;
+	left: 50%;
+	top: 0;
+	width: 4px;
+	height: 100%;
+	transform: translateX(-50%);
+	z-index: 1;
+}
+
+.net-segment {
+	position: absolute;
+	left: 0;
+	width: 100%;
+	height: 16px;
+	background: #fff;
+	border-radius: 2px;
+}
